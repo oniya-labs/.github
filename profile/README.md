@@ -19,6 +19,7 @@
 | --- | --- | --- |
 | [**`core`**](https://github.com/oniya-labs/core) | Zero-dep, low-RAM UI framework for humans & AI agents: 44 core + 47 mobile components, Markdown UI, icons, opt-in router & reactivity, 12 templates, and a Go CLI + MCP server. | [oniya-labs.github.io/core](https://oniya-labs.github.io/core/) |
 | [**`agent-studio`**](https://github.com/oniya-labs/agent-studio) | Zero-backend, 100% local AI Agent Studio powered by Oniya Core + `@nio-labs/web-sdk` (WebGPU / WASM SIMD) with live `OniyaSpec` JSON-to-UI preview. | [oniya-labs.github.io/agent-studio](https://oniya-labs.github.io/agent-studio/) |
+| [**`shiplog`**](https://github.com/oniya-labs/shiplog) | Changelog, roadmap & feature voting micro-SaaS built with Oniya Markdown UI + Markdown API, auto-generated `client.js` & `openapi.json`, and an offline-first PWA. | [oniya-labs.github.io/shiplog](https://oniya-labs.github.io/shiplog/) |
 
 ---
 
