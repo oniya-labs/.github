@@ -18,7 +18,7 @@
 
 | Project | Description | Live Demo / Docs |
 | --- | --- | --- |
-| [**`core`**](https://github.com/oniya-labs/core) | Zero-dep, low-RAM UI & full-stack framework (v0.5.3): 52+ core & 48 mobile components, 21 opt-in plugins, **Markdown UI + Markdown API** (`api.js`, `client.js`, OpenAPI 3.1), `@oniya-labs/ui/db`, 9 signature themes, and a Go CLI + WASM + MCP server. | [oniya-labs.github.io/core](https://oniya-labs.github.io/core/) |
+| [**`core`**](https://github.com/oniya-labs/core) | Zero-dep, low-RAM UI & full-stack framework (**v0.7.5**): **72 core & 72 mobile components**, **300 Lite / 1,000 Full icons**, **21 opt-in plugins**, **Markdown UI + Markdown API** (`api.js`, `client.js`, OpenAPI 3.1), `@oniya-labs/ui/db` (pure-Go SQLite + JS), **12 templates**, **9 signature themes**, and a single-binary **Go CLI + WASM + MCP server**. | [oniya-labs.github.io/core](https://oniya-labs.github.io/core/) |
 | [**`agent-studio`**](https://github.com/oniya-labs/agent-studio) | Zero-backend, 100% local AI Agent Studio powered by Oniya Core + `@nio-labs/web-sdk` (WebGPU / WASM SIMD) with live `OniyaSpec` JSON-to-UI preview. | [oniya-labs.github.io/agent-studio](https://oniya-labs.github.io/agent-studio/) |
 | [**`shiplog`**](https://github.com/oniya-labs/shiplog) | Changelog, roadmap & feature voting micro-SaaS built with Oniya Markdown UI + Markdown API, auto-generated `client.js` & `openapi.json`, and an offline-first PWA. | [oniya-labs.github.io/shiplog](https://oniya-labs.github.io/shiplog/) |
 
@@ -40,7 +40,7 @@ npx -y @oniya-labs/ui validate index.html
 
 ## Design Principles
 
-- **Zero dependencies** — pure CSS custom properties, 21 tiny opt-in vanilla JS plugins, `@oniya-labs/ui/db`, and a standalone Go CLI.
+- **Zero dependencies** — `< 10 KB` gz core CSS, `3.4 KB` gz mobile CSS, 21 tiny opt-in vanilla JS plugins, `@oniya-labs/ui/db`, and a standalone Go CLI.
 - **Markdown to Full Stack** — author UI in `.oniya.md` and universal `fetch(request)` APIs in `api.oniya.md` (runs in Service Workers, Cloudflare Workers, Deno, Bun & Node).
 - **Built for humans & AI agents** — strict class manifest validation, `llms.txt`, `OniyaSpec` safe JSON-to-UI rendering, and a built-in MCP server.
 - **Mobile & desktop ready** — offline-first PWA, Tauri v2, and Capacitor guides for 10+ stacks.
